@@ -1,0 +1,12 @@
+title: tumbleweed
+description: Pure-CPU Arithmetic-DAG Optimizer for Shortest Straight-Line Programs (SLPs)
+theme: jekyll-theme-cayman
+markdown: kramdown
+exclude:
+  - build/
+  - cpp/
+  - data/
+  - python/
+  - tests/
+  - Makefile
+  - pyproject.toml
