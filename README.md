@@ -1,10 +1,23 @@
 # Tumbleweed
 
-<p align="center">
+<!-- GitHub README에서만 보임 (GitHub Pages에서는 숨김 처리) -->
+<p align="center" style="display: none;">
   <a href="https://www.youtube.com/watch?v=wATg4CO98EI" target="_blank">
     <img src="https://img.youtube.com/vi/wATg4CO98EI/maxresdefault.jpg" alt="where the snow recedes mv" width="100%" />
   </a>
 </p>
+
+<!-- GitHub Pages에서만 보임 (GitHub README에서는 자동 제거됨) -->
+<div align="center">
+  <iframe
+    width="100%"
+    style="aspect-ratio: 16 / 9; border: 0;"
+    src="https://www.youtube.com/embed/wATg4CO98EI"
+    title="where the snow recedes mv"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
 
 **Pure-CPU Arithmetic-DAG Optimizer for Shortest Straight-Line Programs (SLPs)**
 
