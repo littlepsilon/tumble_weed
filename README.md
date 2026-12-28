@@ -1,8 +1,15 @@
 # Tumbleweed
 
-<p align="center">
-  <img src="docs/assets/tumbleweed_banner.png" alt="Tumbleweed — Pure-CPU Arithmetic-DAG Optimizer" width="100%" />
-</p>
+<div align="center">
+  <iframe
+    width="100%"
+    style="aspect-ratio: 16 / 9; border: 0;"
+    src="https://www.youtube.com/embed/wATg4CO98EI"
+    title="where the snow recedes mv"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
 
 **Pure-CPU Arithmetic-DAG Optimizer for Shortest Straight-Line Programs (SLPs)**
 
